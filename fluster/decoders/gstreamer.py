@@ -657,6 +657,16 @@ class GStreamerAomAV1Decoder(GStreamerVideo):
 
 
 @register_decoder
+class GStreamerAvmAV2Decoder(GStreamerVideo):
+    """GStreamer AV2 AVM decoder implementation for GStreamer"""
+
+    codec = Codec.AV2
+    decoder_bin = " av2dec "
+    parser = " parsebin ! av2parse "
+    api = "libavm"
+
+
+@register_decoder
 class GStreamerVaAV1Decoder(GStreamerVideo):
     """GStreamer AV1 VA decoder implementation for GStreamer"""
 
