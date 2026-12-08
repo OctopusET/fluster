@@ -31,6 +31,7 @@ class Codec(Enum):
     VP9 = "VP9"
     AAC = "AAC"
     AV1 = "AV1"
+    AV2 = "AV2"
     AC4 = "AC4"
     EAC3 = "EAC3"
     MPEG2_VIDEO = "MPEG2_VIDEO"
